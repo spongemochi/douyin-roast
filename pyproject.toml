@@ -1,0 +1,22 @@
+[project]
+name = "dyroast"
+version = "0.1.0"
+description = "抖音锐评：本机分析观看记录，生成毒舌分享卡"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+png = ["playwright>=1.40"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+dyroast = "dyroast.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["dyroast"]

@@ -1,0 +1,20 @@
+# 个人数据：永远不要提交
+data/
+out/
+raw/
+*.raw.json
+sample_*.json
+raw_sample.json
+login.json
+cli_help*.txt
+where.txt
+.dyroast/
+
+# Python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+*.tar.gz
